@@ -1,0 +1,43 @@
+body{
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  display: flex;
+}
+.todolist{ 
+  padding: 20px;
+  background-color: beige; 
+  border-radius: 10px;
+  width: 500px;
+  height: 300px;
+  text-align: center;
+}
+input{
+  width: 80%;
+  margin: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.303);
+  border-radius: 5px;
+  height: 30px;
+  text-align: center;
+}
+.Add{
+  height: 30px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: rgba(9, 244, 9, 0.714);
+}
+.Delete{
+  height: 30px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  background-color: rgba(244, 60, 9, 0.714);
+  
+}
+.list{
+  list-style: none;
+  justify-content: space-between;
+}
